@@ -13,7 +13,7 @@ from utils import (
     get_nominal_grid,
     extract_pairwise_rows,
     load_dropped_pairs,
-)
+) 
 
 def main() -> None:
     code_dir = Path(__file__).resolve().parent
@@ -22,7 +22,7 @@ def main() -> None:
     if str(code_dir) not in sys.path:
         sys.path.insert(0, str(code_dir))
 
-    # QC params (same as before)
+    # QC params (same as before) 
     xy_thres = 2.0
     bad_corr_thres = 0.9  # currently unused in metrics, kept for future
 

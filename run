@@ -1,4 +1,4 @@
 #!/usr/bin/env bash
 set -ex
 
-python -u pipeline.py "$@"
+python -u pipeline.py "$@" 

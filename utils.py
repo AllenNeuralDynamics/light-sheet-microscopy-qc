@@ -8,7 +8,7 @@ from urllib.parse import urlparse
 import boto3
 import matplotlib.pyplot as plt
 import numpy as np
-import xml.etree.ElementTree as ET
+import xml.etree.ElementTree as ET 
 
 # ----------------------------
 # S3 + plotting helpers

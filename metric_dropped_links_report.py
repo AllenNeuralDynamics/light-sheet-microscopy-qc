@@ -8,7 +8,7 @@ class DroppedLinksReport:
         self.out_s3_prefix = out_s3_prefix
         self.s3 = s3
 
-    def write(
+    def write( 
         self,
         rows_sorted,
         dropped_pairs: Optional[Set[Tuple[int, int]]],

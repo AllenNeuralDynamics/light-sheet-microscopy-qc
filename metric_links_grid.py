@@ -9,7 +9,7 @@ class LinksGridPlot:
         self.out_s3_prefix = out_s3_prefix
         self.s3 = s3
 
-    def make_plot(
+    def make_plot( 
         self,
         rows,
         setup_to_grid: Dict[int, Tuple[int, int, int]],
