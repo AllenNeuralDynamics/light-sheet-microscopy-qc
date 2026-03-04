@@ -1,94 +1,30 @@
 from pathlib import Path
 import sys
-import json
-from urllib.parse import urlparse
-import boto3
-
-
-def mirror_s3_prefix_to_results(s3_prefix: str, results_dir: Path) -> None:
-    """
-    Mirror all S3 objects under `s3_prefix` into the local `/results` directory,
-    preserving relative paths, and print what we downloaded.
-    """
-    parsed = urlparse(s3_prefix)
-    bucket = parsed.netloc
-    prefix = parsed.path.lstrip("/")
-
-    print(f"🔍 Mirroring S3 prefix: s3://{bucket}/{prefix} -> {results_dir}")
-
-    s3 = boto3.client("s3")
-    paginator = s3.get_paginator("list_objects_v2")
-    total_files = 0
-
-    for page in paginator.paginate(Bucket=bucket, Prefix=prefix):
-        contents = page.get("Contents", [])
-        if not contents:
-            continue
-
-        for obj in contents:
-            key = obj["Key"]
-            # Skip any "directory" placeholders
-            if key.endswith("/"):
-                continue
-
-            # Relative path under prefix
-            rel = key[len(prefix):].lstrip("/")
-            local_path = results_dir / rel
-            local_path.parent.mkdir(parents=True, exist_ok=True)
-
-            print(f"📥 Downloading: s3://{bucket}/{key} -> {local_path}")
-            s3.download_file(bucket, key, str(local_path))
-            total_files += 1
-
-    print(f"✅ Finished mirroring {total_files} file(s) from {s3_prefix} into {results_dir}")
-
-
-def list_results_tree(results_dir: Path) -> None:
-    """
-    Recursively list everything under /results so we can see what QC produced.
-    """
-    print(f"\n📂 Contents of {results_dir}:")
-    if not results_dir.exists():
-        print("   (directory does not exist)")
-        return
-
-    count = 0
-    for p in sorted(results_dir.rglob("*")):
-        if p.is_file():
-            rel = p.relative_to(results_dir)
-            size = p.stat().st_size
-            print(f"   - {rel} ({size} bytes)")
-            count += 1
-
-    if count == 0:
-        print("   (no files found)")
-    else:
-        print(f"   → Total files: {count}")
-
-
-def _safe_read_json(path: Path) -> dict:
-    try:
-        with path.open("r") as f:
-            return json.load(f)
-    except FileNotFoundError:
-        print(f"⚠️  JSON file not found: {path}")
-    except Exception as e:
-        print(f"⚠️  Error reading JSON {path}: {e!r}")
-    return {}
-
+from metric_pairwise_csv import PairwiseCSVWriter
+from metric_corr_shift import CorrAndShiftPlots
+from metric_links_grid import LinksGridPlot
+from metric_dropped_links_report import DroppedLinksReport
+from utils import (
+    mirror_s3_prefix_to_results,
+    list_results_tree,
+    _safe_read_json,
+    create_s3_client,
+    load_xml_root,
+    get_nominal_grid,
+    extract_pairwise_rows,
+    load_dropped_pairs,
+)
 
 def main() -> None:
     code_dir = Path(__file__).resolve().parent
 
-    # Ensure /code is on sys.path so `qc` can be imported
+    # Ensure /code is on sys.path so metric modules + utils can be imported
     if str(code_dir) not in sys.path:
         sys.path.insert(0, str(code_dir))
 
-    # Import QC after sys.path setup
-    from qc import quality_control
-
+    # QC params (same as before)
     xy_thres = 2.0
-    bad_corr_thres = 0.9  # links below this are drawn as 'bad' on the grid
+    bad_corr_thres = 0.9  # currently unused in metrics, kept for future
 
     # Ensure /results exists
     results_dir = Path("/results")
@@ -100,7 +36,7 @@ def main() -> None:
         print("⚠️  /data does not exist. Nothing to QC yet. Exiting gracefully.")
         return
 
-    # Fetch dataset name from path
+    # Fetch dataset name from metadata
     bucket_name = "aind-open-data"
     data_description_path = data_folder / "output_aind_metadata" / "data_description.json"
     if not data_description_path.exists():
@@ -111,16 +47,15 @@ def main() -> None:
     dd = _safe_read_json(data_description_path)
     dataset_name = dd.get("name")
     if not dataset_name:
-        print("⚠️  No valid 'name' found in data_description.json. Skipping QC and exiting gracefully.")
+        print(
+            "⚠️  No valid 'name' found in data_description.json. "
+            "Skipping QC and exiting gracefully."
+        )
         return
 
     # --------------------------------------------------
     # Find BigStitcher XML + any variants (e.g. .xml~1)
     # --------------------------------------------------
-    # This will match:
-    #   bigstitcher.xml
-    #   bigstitcher.xml~1
-    #   bigstitcher_view.settings.xml
     all_xml_candidates = sorted(data_folder.glob("bigstitcher*.xml*"))
 
     if not all_xml_candidates:
@@ -144,13 +79,95 @@ def main() -> None:
         for b in backup_xmls:
             print(f"   - {b}")
 
+    # --------------------------------------------------
+    # Optional: solver_removed_links.csv under /data
+    # --------------------------------------------------
+    dropped_csv_path = data_folder / "solver_removed_links.csv"
+    if dropped_csv_path.exists():
+        print(f"✅ Found solver_removed_links CSV at: {dropped_csv_path}")
+        dropped_csv_arg: str | None = str(dropped_csv_path)
+    else:
+        print(
+            "ℹ️ No solver_removed_links.csv found under /data; "
+            "QC will run without solver-dropped-link annotations."
+        )
+        dropped_csv_arg = None
+
     # Get output path on S3 where QC writes its artifacts
     output_path = f"s3://{bucket_name}/{dataset_name}/image_tile_alignment/alignment_metrics"
     print(f"🧪 QC output will be written to: {output_path}")
 
-    # Run QC (writes to S3) using the main XML
-    qc = quality_control(str(xml_path), output_path, xy_thres, bad_corr_thres)
-    qc.run_qc()
+    # ----------------------------
+    # Run QC pipeline inline
+    # ----------------------------
+    s3 = create_s3_client()
+
+    # Load XML + base structures
+    root = load_xml_root(str(xml_path), s3)
+    setup_to_grid = get_nominal_grid(root)
+    rows = extract_pairwise_rows(root, xy_thres)
+    rows_sorted = sorted(rows, key=lambda r: r[5], reverse=True)
+
+    # Dropped-link info (optional)
+    from typing import Optional, Set, Dict, Tuple  # local to keep imports minimal
+
+    dropped_pairs: Optional[Set[Tuple[int, int]]] = None
+    pair_errors: Dict[Tuple[int, int], float] = {}
+
+    if dropped_csv_arg:
+        print(
+            f"🔎 Attempting to load solver-dropped links from: "
+            f"{dropped_csv_arg}"
+        )
+        dropped_pairs_loaded, pair_errors_loaded = load_dropped_pairs(
+            dropped_csv_arg
+        )
+        if dropped_pairs_loaded:
+            dropped_pairs = dropped_pairs_loaded
+            pair_errors = pair_errors_loaded
+            print(
+                f"✅ Using {len(dropped_pairs)} dropped pair(s) "
+                "for QC annotations."
+            )
+        else:
+            print(
+                "⚠️ No valid dropped pairs found in solver_removed_links.csv; "
+                "continuing without dropped-link annotations."
+            )
+
+    # Metric writers
+    csv_writer = PairwiseCSVWriter(output_path, s3)
+    corr_shift = CorrAndShiftPlots(output_path, s3)
+    links_grid = LinksGridPlot(output_path, s3)
+    dropped_report = DroppedLinksReport(output_path, s3)
+
+    csv_uri = csv_writer.write(rows_sorted, dropped_pairs)
+    (
+        corr_png_uri,
+        shifts_all_png_uri,
+        shifts_kept_png_uri,
+    ) = corr_shift.make_plots(rows_sorted, dropped_pairs)
+
+    links_grid_png_uri = links_grid.make_plot(
+        rows, setup_to_grid, dropped_pairs
+    )
+
+    dropped_txt_uri = None
+    if dropped_pairs:
+        dropped_txt_uri = dropped_report.write(
+            rows_sorted, dropped_pairs, pair_errors
+        )
+        print("  Dropped links report:", dropped_txt_uri)
+
+    print("QC done.")
+    print("  CSV  :", csv_uri)
+    print("  Plots:")
+    print("    corr vs rank   :", corr_png_uri)
+    print("    shifts (all)   :", shifts_all_png_uri)
+    print("    shifts (kept)  :", shifts_kept_png_uri)
+    print("    links (grid)   :", links_grid_png_uri)
+    if dropped_txt_uri:
+        print("    dropped link metrics:", dropped_txt_uri)
 
     # Mirror QC output from S3 back into /results
     mirror_s3_prefix_to_results(output_path, results_dir)
