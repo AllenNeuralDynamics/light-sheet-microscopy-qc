@@ -1,0 +1,13 @@
+[project]
+name = "light-sheet-microscopy-qc"
+version = "0.1.0"
+description = "QC metrics and reports for light-sheet microscopy alignment outputs"
+requires-python = ">=3.10"
+dependencies = [
+    "boto3",
+    "numpy",
+    "matplotlib",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

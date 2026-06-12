@@ -1,0 +1,777 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SpimData version="0.2">
+  <BasePath type="relative">.</BasePath>
+  <SequenceDescription>
+    <ImageLoader format="bdv.multimg.zarr" version="2.1">
+      <zarr type="absolute">s3://aind-open-data/HCR_823476-s1-ls2_2025-11-18_00-00-00_processed_2026-02-13_17-34-18/image_radial_correction/</zarr>
+      <zgroups>
+        <zgroup setup="0" tp="0" path="Tile_X_0000_Y_0000_Z_0000_ch_488.ome.zarr" />
+        <zgroup setup="1" tp="0" path="Tile_X_0000_Y_0001_Z_0000_ch_488.ome.zarr" />
+        <zgroup setup="2" tp="0" path="Tile_X_0000_Y_0002_Z_0000_ch_488.ome.zarr" />
+        <zgroup setup="3" tp="0" path="Tile_X_0000_Y_0003_Z_0000_ch_488.ome.zarr" />
+        <zgroup setup="4" tp="0" path="Tile_X_0001_Y_0000_Z_0000_ch_488.ome.zarr" />
+        <zgroup setup="5" tp="0" path="Tile_X_0001_Y_0001_Z_0000_ch_488.ome.zarr" />
+        <zgroup setup="6" tp="0" path="Tile_X_0001_Y_0002_Z_0000_ch_488.ome.zarr" />
+        <zgroup setup="7" tp="0" path="Tile_X_0001_Y_0003_Z_0000_ch_488.ome.zarr" />
+        <zgroup setup="8" tp="0" path="Tile_X_0002_Y_0000_Z_0000_ch_488.ome.zarr" />
+        <zgroup setup="9" tp="0" path="Tile_X_0002_Y_0001_Z_0000_ch_488.ome.zarr" />
+        <zgroup setup="10" tp="0" path="Tile_X_0002_Y_0002_Z_0000_ch_488.ome.zarr" />
+        <zgroup setup="11" tp="0" path="Tile_X_0002_Y_0003_Z_0000_ch_488.ome.zarr" />
+        <zgroup setup="12" tp="0" path="Tile_X_0003_Y_0000_Z_0000_ch_488.ome.zarr" />
+        <zgroup setup="13" tp="0" path="Tile_X_0003_Y_0001_Z_0000_ch_488.ome.zarr" />
+        <zgroup setup="14" tp="0" path="Tile_X_0003_Y_0002_Z_0000_ch_488.ome.zarr" />
+        <zgroup setup="15" tp="0" path="Tile_X_0003_Y_0003_Z_0000_ch_488.ome.zarr" />
+      </zgroups>
+    </ImageLoader>
+    <ViewSetups>
+      <ViewSetup>
+        <id>0</id>
+        <name>Tile_X_0000_Y_0000_Z_0000_ch_488.ome.zarr</name>
+        <size>1920 1920 1414</size>
+        <voxelSize>
+          <unit>µm</unit>
+          <size>0.0920179382864407 0.0920179382864407 0.4586981717240068</size>
+        </voxelSize>
+        <attributes>
+          <illumination>0</illumination>
+          <channel>488</channel>
+          <tile>0</tile>
+          <angle>0</angle>
+        </attributes>
+      </ViewSetup>
+      <ViewSetup>
+        <id>1</id>
+        <name>Tile_X_0000_Y_0001_Z_0000_ch_488.ome.zarr</name>
+        <size>1920 1920 1414</size>
+        <voxelSize>
+          <unit>µm</unit>
+          <size>0.0920179382864407 0.0920179382864407 0.4586981717240068</size>
+        </voxelSize>
+        <attributes>
+          <illumination>0</illumination>
+          <channel>488</channel>
+          <tile>1</tile>
+          <angle>0</angle>
+        </attributes>
+      </ViewSetup>
+      <ViewSetup>
+        <id>2</id>
+        <name>Tile_X_0000_Y_0002_Z_0000_ch_488.ome.zarr</name>
+        <size>1920 1920 1414</size>
+        <voxelSize>
+          <unit>µm</unit>
+          <size>0.0920179382864407 0.0920179382864407 0.4586981717240068</size>
+        </voxelSize>
+        <attributes>
+          <illumination>0</illumination>
+          <channel>488</channel>
+          <tile>2</tile>
+          <angle>0</angle>
+        </attributes>
+      </ViewSetup>
+      <ViewSetup>
+        <id>3</id>
+        <name>Tile_X_0000_Y_0003_Z_0000_ch_488.ome.zarr</name>
+        <size>1920 1920 1414</size>
+        <voxelSize>
+          <unit>µm</unit>
+          <size>0.0920179382864407 0.0920179382864407 0.4586981717240068</size>
+        </voxelSize>
+        <attributes>
+          <illumination>0</illumination>
+          <channel>488</channel>
+          <tile>3</tile>
+          <angle>0</angle>
+        </attributes>
+      </ViewSetup>
+      <ViewSetup>
+        <id>4</id>
+        <name>Tile_X_0001_Y_0000_Z_0000_ch_488.ome.zarr</name>
+        <size>1920 1920 1414</size>
+        <voxelSize>
+          <unit>µm</unit>
+          <size>0.0920179382864407 0.0920179382864407 0.4586981717240068</size>
+        </voxelSize>
+        <attributes>
+          <illumination>0</illumination>
+          <channel>488</channel>
+          <tile>4</tile>
+          <angle>0</angle>
+        </attributes>
+      </ViewSetup>
+      <ViewSetup>
+        <id>5</id>
+        <name>Tile_X_0001_Y_0001_Z_0000_ch_488.ome.zarr</name>
+        <size>1920 1920 1414</size>
+        <voxelSize>
+          <unit>µm</unit>
+          <size>0.0920179382864407 0.0920179382864407 0.4586981717240068</size>
+        </voxelSize>
+        <attributes>
+          <illumination>0</illumination>
+          <channel>488</channel>
+          <tile>5</tile>
+          <angle>0</angle>
+        </attributes>
+      </ViewSetup>
+      <ViewSetup>
+        <id>6</id>
+        <name>Tile_X_0001_Y_0002_Z_0000_ch_488.ome.zarr</name>
+        <size>1920 1920 1414</size>
+        <voxelSize>
+          <unit>µm</unit>
+          <size>0.0920179382864407 0.0920179382864407 0.4586981717240068</size>
+        </voxelSize>
+        <attributes>
+          <illumination>0</illumination>
+          <channel>488</channel>
+          <tile>6</tile>
+          <angle>0</angle>
+        </attributes>
+      </ViewSetup>
+      <ViewSetup>
+        <id>7</id>
+        <name>Tile_X_0001_Y_0003_Z_0000_ch_488.ome.zarr</name>
+        <size>1920 1920 1414</size>
+        <voxelSize>
+          <unit>µm</unit>
+          <size>0.0920179382864407 0.0920179382864407 0.4586981717240068</size>
+        </voxelSize>
+        <attributes>
+          <illumination>0</illumination>
+          <channel>488</channel>
+          <tile>7</tile>
+          <angle>0</angle>
+        </attributes>
+      </ViewSetup>
+      <ViewSetup>
+        <id>8</id>
+        <name>Tile_X_0002_Y_0000_Z_0000_ch_488.ome.zarr</name>
+        <size>1920 1920 1414</size>
+        <voxelSize>
+          <unit>µm</unit>
+          <size>0.0920179382864407 0.0920179382864407 0.4586981717240068</size>
+        </voxelSize>
+        <attributes>
+          <illumination>0</illumination>
+          <channel>488</channel>
+          <tile>8</tile>
+          <angle>0</angle>
+        </attributes>
+      </ViewSetup>
+      <ViewSetup>
+        <id>9</id>
+        <name>Tile_X_0002_Y_0001_Z_0000_ch_488.ome.zarr</name>
+        <size>1920 1920 1414</size>
+        <voxelSize>
+          <unit>µm</unit>
+          <size>0.0920179382864407 0.0920179382864407 0.4586981717240068</size>
+        </voxelSize>
+        <attributes>
+          <illumination>0</illumination>
+          <channel>488</channel>
+          <tile>9</tile>
+          <angle>0</angle>
+        </attributes>
+      </ViewSetup>
+      <ViewSetup>
+        <id>10</id>
+        <name>Tile_X_0002_Y_0002_Z_0000_ch_488.ome.zarr</name>
+        <size>1920 1920 1414</size>
+        <voxelSize>
+          <unit>µm</unit>
+          <size>0.0920179382864407 0.0920179382864407 0.4586981717240068</size>
+        </voxelSize>
+        <attributes>
+          <illumination>0</illumination>
+          <channel>488</channel>
+          <tile>10</tile>
+          <angle>0</angle>
+        </attributes>
+      </ViewSetup>
+      <ViewSetup>
+        <id>11</id>
+        <name>Tile_X_0002_Y_0003_Z_0000_ch_488.ome.zarr</name>
+        <size>1920 1920 1414</size>
+        <voxelSize>
+          <unit>µm</unit>
+          <size>0.0920179382864407 0.0920179382864407 0.4586981717240068</size>
+        </voxelSize>
+        <attributes>
+          <illumination>0</illumination>
+          <channel>488</channel>
+          <tile>11</tile>
+          <angle>0</angle>
+        </attributes>
+      </ViewSetup>
+      <ViewSetup>
+        <id>12</id>
+        <name>Tile_X_0003_Y_0000_Z_0000_ch_488.ome.zarr</name>
+        <size>1920 1920 1414</size>
+        <voxelSize>
+          <unit>µm</unit>
+          <size>0.0920179382864407 0.0920179382864407 0.4586981717240068</size>
+        </voxelSize>
+        <attributes>
+          <illumination>0</illumination>
+          <channel>488</channel>
+          <tile>12</tile>
+          <angle>0</angle>
+        </attributes>
+      </ViewSetup>
+      <ViewSetup>
+        <id>13</id>
+        <name>Tile_X_0003_Y_0001_Z_0000_ch_488.ome.zarr</name>
+        <size>1920 1920 1414</size>
+        <voxelSize>
+          <unit>µm</unit>
+          <size>0.0920179382864407 0.0920179382864407 0.4586981717240068</size>
+        </voxelSize>
+        <attributes>
+          <illumination>0</illumination>
+          <channel>488</channel>
+          <tile>13</tile>
+          <angle>0</angle>
+        </attributes>
+      </ViewSetup>
+      <ViewSetup>
+        <id>14</id>
+        <name>Tile_X_0003_Y_0002_Z_0000_ch_488.ome.zarr</name>
+        <size>1920 1920 1414</size>
+        <voxelSize>
+          <unit>µm</unit>
+          <size>0.0920179382864407 0.0920179382864407 0.4586981717240068</size>
+        </voxelSize>
+        <attributes>
+          <illumination>0</illumination>
+          <channel>488</channel>
+          <tile>14</tile>
+          <angle>0</angle>
+        </attributes>
+      </ViewSetup>
+      <ViewSetup>
+        <id>15</id>
+        <name>Tile_X_0003_Y_0003_Z_0000_ch_488.ome.zarr</name>
+        <size>1920 1920 1414</size>
+        <voxelSize>
+          <unit>µm</unit>
+          <size>0.0920179382864407 0.0920179382864407 0.4586981717240068</size>
+        </voxelSize>
+        <attributes>
+          <illumination>0</illumination>
+          <channel>488</channel>
+          <tile>15</tile>
+          <angle>0</angle>
+        </attributes>
+      </ViewSetup>
+      <Attributes name="illumination">
+        <Illumination>
+          <id>0</id>
+          <name>0</name>
+        </Illumination>
+      </Attributes>
+      <Attributes name="channel">
+        <Channel>
+          <id>488</id>
+          <name>488</name>
+        </Channel>
+      </Attributes>
+      <Attributes name="tile">
+        <Tile>
+          <id>0</id>
+          <name>Tile_X_0000_Y_0000_Z_0000</name>
+        </Tile>
+        <Tile>
+          <id>1</id>
+          <name>Tile_X_0000_Y_0001_Z_0000</name>
+        </Tile>
+        <Tile>
+          <id>2</id>
+          <name>Tile_X_0000_Y_0002_Z_0000</name>
+        </Tile>
+        <Tile>
+          <id>3</id>
+          <name>Tile_X_0000_Y_0003_Z_0000</name>
+        </Tile>
+        <Tile>
+          <id>4</id>
+          <name>Tile_X_0001_Y_0000_Z_0000</name>
+        </Tile>
+        <Tile>
+          <id>5</id>
+          <name>Tile_X_0001_Y_0001_Z_0000</name>
+        </Tile>
+        <Tile>
+          <id>6</id>
+          <name>Tile_X_0001_Y_0002_Z_0000</name>
+        </Tile>
+        <Tile>
+          <id>7</id>
+          <name>Tile_X_0001_Y_0003_Z_0000</name>
+        </Tile>
+        <Tile>
+          <id>8</id>
+          <name>Tile_X_0002_Y_0000_Z_0000</name>
+        </Tile>
+        <Tile>
+          <id>9</id>
+          <name>Tile_X_0002_Y_0001_Z_0000</name>
+        </Tile>
+        <Tile>
+          <id>10</id>
+          <name>Tile_X_0002_Y_0002_Z_0000</name>
+        </Tile>
+        <Tile>
+          <id>11</id>
+          <name>Tile_X_0002_Y_0003_Z_0000</name>
+        </Tile>
+        <Tile>
+          <id>12</id>
+          <name>Tile_X_0003_Y_0000_Z_0000</name>
+        </Tile>
+        <Tile>
+          <id>13</id>
+          <name>Tile_X_0003_Y_0001_Z_0000</name>
+        </Tile>
+        <Tile>
+          <id>14</id>
+          <name>Tile_X_0003_Y_0002_Z_0000</name>
+        </Tile>
+        <Tile>
+          <id>15</id>
+          <name>Tile_X_0003_Y_0003_Z_0000</name>
+        </Tile>
+      </Attributes>
+      <Attributes name="angle">
+        <Angle>
+          <id>0</id>
+          <name>0</name>
+        </Angle>
+      </Attributes>
+    </ViewSetups>
+    <Timepoints type="pattern">
+      <integerpattern>0</integerpattern>
+    </Timepoints>
+    <MissingViews />
+  </SequenceDescription>
+  <ViewRegistrations>
+    <ViewRegistration timepoint="0" setup="0">
+      <ViewTransform type="affine">
+        <Name>InterpolatedAffineModel3D</Name>
+        <affine>1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0</affine>
+      </ViewTransform>
+      <ViewTransform type="affine">
+        <Name>Translation to Nominal Grid</Name>
+        <affine>1.0 0.0 0.0 -2735.0 0.0 1.0 0.0 -2736.0 0.0 0.0 1.0 0.0</affine>
+      </ViewTransform>
+    </ViewRegistration>
+    <ViewRegistration timepoint="0" setup="1">
+      <ViewTransform type="affine">
+        <Name>InterpolatedAffineModel3D</Name>
+        <affine>0.9995027633976186 -1.9700914124818125E-4 -3.9469522926705136E-5 -11.546117473697514 3.740299357125184E-4 1.0004132563570727 2.040372475748817E-5 8.516214954845173 2.9262104472572954E-4 1.46892052647859E-4 0.999999277313518 1.2093210927903215</affine>
+      </ViewTransform>
+      <ViewTransform type="affine">
+        <Name>Translation to Nominal Grid</Name>
+        <affine>1.0 0.0 0.0 -2735.0 0.0 1.0 0.0 -911.0 0.0 0.0 1.0 0.0</affine>
+      </ViewTransform>
+    </ViewRegistration>
+    <ViewRegistration timepoint="0" setup="2">
+      <ViewTransform type="affine">
+        <Name>InterpolatedAffineModel3D</Name>
+        <affine>0.9998047944782421 -1.815380495254942E-4 -4.090065479200857E-5 -15.889074156585785 5.0467129703741044E-5 0.9995726259051033 3.8196859999018266E-5 13.593196062765518 -5.365851101843577E-5 -1.6853551082853202E-5 0.9999993820100533 1.7519193903943233</affine>
+      </ViewTransform>
+      <ViewTransform type="affine">
+        <Name>Translation to Nominal Grid</Name>
+        <affine>1.0 0.0 0.0 -2735.0 0.0 1.0 0.0 911.0 0.0 0.0 1.0 0.0</affine>
+      </ViewTransform>
+    </ViewRegistration>
+    <ViewRegistration timepoint="0" setup="3">
+      <ViewTransform type="affine">
+        <Name>InterpolatedAffineModel3D</Name>
+        <affine>1.0008038571057833 -2.2498783402536028E-4 -4.119629607443838E-5 -21.804566848950753 0.0012154425473486399 1.0006398659199403 4.9994344642654147E-5 17.668211283076573 -2.651502363475914E-4 -1.839788148713143E-4 0.9999995308003521 3.999883654155724</affine>
+      </ViewTransform>
+      <ViewTransform type="affine">
+        <Name>Translation to Nominal Grid</Name>
+        <affine>1.0 0.0 0.0 -2735.0 0.0 1.0 0.0 2736.0 0.0 0.0 1.0 0.0</affine>
+      </ViewTransform>
+    </ViewRegistration>
+    <ViewRegistration timepoint="0" setup="4">
+      <ViewTransform type="affine">
+        <Name>InterpolatedAffineModel3D</Name>
+        <affine>1.0002760368216799 8.563818626520199E-5 -4.418134141134314E-6 -15.531351947494825 -2.6981108069194706E-4 0.9997098424627773 4.8446951494549685E-5 5.285129468424042 -3.076908535559507E-4 -1.960186811062259E-4 0.9999993810906092 0.29374433228588265</affine>
+      </ViewTransform>
+      <ViewTransform type="affine">
+        <Name>Translation to Nominal Grid</Name>
+        <affine>1.0 0.0 0.0 -911.0 0.0 1.0 0.0 -2736.0 0.0 0.0 1.0 0.0</affine>
+      </ViewTransform>
+    </ViewRegistration>
+    <ViewRegistration timepoint="0" setup="5">
+      <ViewTransform type="affine">
+        <Name>InterpolatedAffineModel3D</Name>
+        <affine>1.000148119349777 -6.717737108059938E-5 -2.0499894953826577E-5 -24.474343525273895 -2.3969297140071804E-4 0.9997701956842886 3.889750574129885E-5 13.681597733242402 -1.5543830375077595E-4 1.8260243265587417E-5 0.9999991295770253 1.2165380181017666</affine>
+      </ViewTransform>
+      <ViewTransform type="affine">
+        <Name>Translation to Nominal Grid</Name>
+        <affine>1.0 0.0 0.0 -911.0 0.0 1.0 0.0 -911.0 0.0 0.0 1.0 0.0</affine>
+      </ViewTransform>
+    </ViewRegistration>
+    <ViewRegistration timepoint="0" setup="6">
+      <ViewTransform type="affine">
+        <Name>InterpolatedAffineModel3D</Name>
+        <affine>0.9998066833393464 3.382294297498335E-5 -5.800074417999141E-5 -28.319306367476454 3.2694291608972425E-4 1.0000435391390807 3.617474890145607E-5 19.888975490681684 2.8310643572616314E-4 1.4735243532098847E-4 0.9999992134604421 1.5243808824352754</affine>
+      </ViewTransform>
+      <ViewTransform type="affine">
+        <Name>Translation to Nominal Grid</Name>
+        <affine>1.0 0.0 0.0 -911.0 0.0 1.0 0.0 911.0 0.0 0.0 1.0 0.0</affine>
+      </ViewTransform>
+    </ViewRegistration>
+    <ViewRegistration timepoint="0" setup="7">
+      <ViewTransform type="affine">
+        <Name>InterpolatedAffineModel3D</Name>
+        <affine>0.9996340748462013 -4.333124351763861E-4 -7.387989042101145E-5 -31.57095610039827 0.0010178474159898106 0.9997697927330094 4.9116328231161755E-5 23.46233928020169 5.112152513082965E-4 -1.010206387700866E-4 0.9999993732922823 4.672998983042965</affine>
+      </ViewTransform>
+      <ViewTransform type="affine">
+        <Name>Translation to Nominal Grid</Name>
+        <affine>1.0 0.0 0.0 -911.0 0.0 1.0 0.0 2736.0 0.0 0.0 1.0 0.0</affine>
+      </ViewTransform>
+    </ViewRegistration>
+    <ViewRegistration timepoint="0" setup="8">
+      <ViewTransform type="affine">
+        <Name>InterpolatedAffineModel3D</Name>
+        <affine>0.9999803664505078 3.2758594445186256E-4 -3.1669404420671374E-5 16.896889947146374 9.509170978937734E-5 0.9998212793462413 6.696860610268678E-5 11.794474140533023 8.871532755584298E-5 -1.0172510637511974E-4 0.9999993429576132 1.6812941510818407</affine>
+      </ViewTransform>
+      <ViewTransform type="affine">
+        <Name>Translation to Nominal Grid</Name>
+        <affine>1.0 0.0 0.0 912.0 0.0 1.0 0.0 -2736.0 0.0 0.0 1.0 0.0</affine>
+      </ViewTransform>
+    </ViewRegistration>
+    <ViewRegistration timepoint="0" setup="9">
+      <ViewTransform type="affine">
+        <Name>InterpolatedAffineModel3D</Name>
+        <affine>1.000078623789538 -1.0009104086678496E-4 -4.034123032055325E-5 7.319801454297751 1.871786795499974E-4 0.9999870265791401 7.257795896275307E-5 19.611878108384275 1.188587060892361E-4 -1.9226804050230707E-4 0.9999992776237078 2.0698154802375712</affine>
+      </ViewTransform>
+      <ViewTransform type="affine">
+        <Name>Translation to Nominal Grid</Name>
+        <affine>1.0 0.0 0.0 912.0 0.0 1.0 0.0 -911.0 0.0 0.0 1.0 0.0</affine>
+      </ViewTransform>
+    </ViewRegistration>
+    <ViewRegistration timepoint="0" setup="10">
+      <ViewTransform type="affine">
+        <Name>InterpolatedAffineModel3D</Name>
+        <affine>1.0002555653834995 -2.6743846321742465E-4 -4.709192037920014E-5 3.6287985406413417 1.7246356500498727E-4 1.000258043072983 6.285688858440172E-5 27.008775851638042 1.4168043984966308E-4 -6.442163575896336E-5 0.9999987297883417 3.9876677139207803</affine>
+      </ViewTransform>
+      <ViewTransform type="affine">
+        <Name>Translation to Nominal Grid</Name>
+        <affine>1.0 0.0 0.0 912.0 0.0 1.0 0.0 911.0 0.0 0.0 1.0 0.0</affine>
+      </ViewTransform>
+    </ViewRegistration>
+    <ViewRegistration timepoint="0" setup="11">
+      <ViewTransform type="affine">
+        <Name>InterpolatedAffineModel3D</Name>
+        <affine>0.9995264492785657 -7.037368648409692E-4 -3.6663934422787943E-5 1.8117350168093893 3.068895863988215E-4 0.9995920382174962 6.514974053620989E-5 31.605802247693198 -2.1007256785656592E-4 -1.766903524575527E-4 0.999999030472293 6.846113885115164</affine>
+      </ViewTransform>
+      <ViewTransform type="affine">
+        <Name>Translation to Nominal Grid</Name>
+        <affine>1.0 0.0 0.0 912.0 0.0 1.0 0.0 2736.0 0.0 0.0 1.0 0.0</affine>
+      </ViewTransform>
+    </ViewRegistration>
+    <ViewRegistration timepoint="0" setup="12">
+      <ViewTransform type="affine">
+        <Name>InterpolatedAffineModel3D</Name>
+        <affine>0.9997437447947342 0.0010247524794907605 -3.407185150326398E-5 28.6766298778969 9.895445047453677E-4 0.9995500496803542 8.121957304454127E-5 15.398891884305431 -9.967457267914922E-6 -2.0302971825842964E-4 0.9999993731189136 2.82959644949658</affine>
+      </ViewTransform>
+      <ViewTransform type="affine">
+        <Name>Translation to Nominal Grid</Name>
+        <affine>1.0 0.0 0.0 2736.0 0.0 1.0 0.0 -2736.0 0.0 0.0 1.0 0.0</affine>
+      </ViewTransform>
+    </ViewRegistration>
+    <ViewRegistration timepoint="0" setup="13">
+      <ViewTransform type="affine">
+        <Name>InterpolatedAffineModel3D</Name>
+        <affine>0.9998015364823704 -3.0917641625801567E-4 -3.903460343806593E-5 19.157259387592372 5.963742424569448E-4 1.0000250590989301 8.314102681299469E-5 24.793441949043714 4.4415627671573355E-5 -1.8226961243623664E-4 0.9999992922584104 2.5741793069897425</affine>
+      </ViewTransform>
+      <ViewTransform type="affine">
+        <Name>Translation to Nominal Grid</Name>
+        <affine>1.0 0.0 0.0 2736.0 0.0 1.0 0.0 -911.0 0.0 0.0 1.0 0.0</affine>
+      </ViewTransform>
+    </ViewRegistration>
+    <ViewRegistration timepoint="0" setup="14">
+      <ViewTransform type="affine">
+        <Name>InterpolatedAffineModel3D</Name>
+        <affine>1.000024384164786 -5.948264608278667E-4 -3.87467164501056E-5 15.842356983483821 -1.7023839775757962E-5 0.9999889545823624 9.315271735011019E-5 34.28252277050062 -4.8857658846971104E-5 -4.488022626394063E-4 0.9999989181964489 5.635262467571</affine>
+      </ViewTransform>
+      <ViewTransform type="affine">
+        <Name>Translation to Nominal Grid</Name>
+        <affine>1.0 0.0 0.0 2736.0 0.0 1.0 0.0 911.0 0.0 0.0 1.0 0.0</affine>
+      </ViewTransform>
+    </ViewRegistration>
+    <ViewRegistration timepoint="0" setup="15">
+      <ViewTransform type="affine">
+        <Name>InterpolatedAffineModel3D</Name>
+        <affine>1.0003213820461223 -6.673674386737907E-4 -5.452108246963067E-5 11.229464177027674 -4.3043978406856367E-4 1.0003049379214157 5.5057748005887154E-5 36.25954106818981 3.3911225327779633E-4 3.138289534029424E-4 0.9999990013177505 3.3028166897788878</affine>
+      </ViewTransform>
+      <ViewTransform type="affine">
+        <Name>Translation to Nominal Grid</Name>
+        <affine>1.0 0.0 0.0 2736.0 0.0 1.0 0.0 2736.0 0.0 0.0 1.0 0.0</affine>
+      </ViewTransform>
+    </ViewRegistration>
+  </ViewRegistrations>
+  <ViewInterestPoints />
+  <BoundingBoxes />
+  <PointSpreadFunctions />
+  <StitchingResults>
+    <PairwiseResult view_setup_a="15" view_setup_b="14" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 3.3493816259951927 0.0 1.0 0.0 -0.7713177077940827 0.0 0.0 1.0 -1.6398312315768635</shift>
+      <correlation>0.9430483317390967</correlation>
+      <hash>52925.0</hash>
+      <overlap_boundingbox>2736.0 2736.0 0.0 4655.0 2830.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="13" view_setup_b="12" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 8.093045043239727 0.0 1.0 0.0 -6.969504069344566 0.0 0.0 1.0 0.008905790509863898</shift>
+      <correlation>0.9747062598074022</correlation>
+      <hash>1867.0</hash>
+      <overlap_boundingbox>2736.0 -911.0 0.0 4655.0 -817.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="7" view_setup_b="6" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 5.830481977627642 0.0 1.0 0.0 -3.1382476980645606 0.0 0.0 1.0 -2.65369251269658</shift>
+      <correlation>0.9857258090697559</correlation>
+      <hash>1867.0</hash>
+      <overlap_boundingbox>-911.0 2736.0 0.0 1008.0 2830.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="3" view_setup_b="2" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 8.994268293226469 0.0 1.0 0.0 -3.6822550861804757 0.0 0.0 1.0 -2.405433235266628</shift>
+      <correlation>0.9749732468187592</correlation>
+      <hash>-23669.0</hash>
+      <overlap_boundingbox>-2735.0 2736.0 0.0 -816.0 2830.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="1" view_setup_b="0" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 9.935192129808911 0.0 1.0 0.0 -6.996823991810743 0.0 0.0 1.0 -0.27012822906837364</shift>
+      <correlation>0.9695858730269128</correlation>
+      <hash>-74727.0</hash>
+      <overlap_boundingbox>-2735.0 -911.0 0.0 -816.0 -817.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="5" view_setup_b="4" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 8.804991780403952 0.0 1.0 0.0 -7.204398848618439 0.0 0.0 1.0 -0.9291911331389956</shift>
+      <correlation>0.9866176989948453</correlation>
+      <hash>-49191.0</hash>
+      <overlap_boundingbox>-911.0 -911.0 0.0 1008.0 -817.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="11" view_setup_b="10" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 4.002046266099001 0.0 1.0 0.0 -2.403248093884372 0.0 0.0 1.0 -2.386597413708614</shift>
+      <correlation>0.9703103498252983</correlation>
+      <hash>27389.0</hash>
+      <overlap_boundingbox>912.0 2736.0 0.0 2831.0 2830.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="9" view_setup_b="8" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 8.650375304453178 0.0 1.0 0.0 -6.075550723347533 0.0 0.0 1.0 -0.42653678306881654</shift>
+      <correlation>0.9756554290729336</correlation>
+      <hash>-23669.0</hash>
+      <overlap_boundingbox>912.0 -911.0 0.0 2831.0 -817.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="14" view_setup_b="9" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 -8.422664860535406 0.0 1.0 0.0 -14.676232030076903 0.0 0.0 1.0 -2.905685429644109</shift>
+      <correlation>0.936612588829288</correlation>
+      <hash>3702.0</hash>
+      <overlap_boundingbox>2736.0 911.0 0.0 2831.0 1008.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="10" view_setup_b="5" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 -28.46879795725988 0.0 1.0 0.0 -14.761125138239095 0.0 0.0 1.0 -3.2793709491163554</shift>
+      <correlation>0.8405742375730442</correlation>
+      <hash>-21821.0</hash>
+      <overlap_boundingbox>912.0 911.0 0.0 1008.0 1008.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="6" view_setup_b="1" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 16.71778997940828 0.0 1.0 0.0 -9.416670401565852 0.0 0.0 1.0 -0.021781945395330512</shift>
+      <correlation>0.9831876247629908</correlation>
+      <hash>-47356.0</hash>
+      <overlap_boundingbox>-911.0 911.0 0.0 -816.0 1008.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="14" view_setup_b="10" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 -9.752813440916498 0.0 1.0 0.0 -7.136921953923775 0.0 0.0 1.0 -0.9254890185281965</shift>
+      <correlation>0.9166351129699305</correlation>
+      <hash>27388.0</hash>
+      <overlap_boundingbox>2736.0 911.0 0.0 2831.0 2830.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="10" view_setup_b="6" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 -30.789573501457767 0.0 1.0 0.0 -7.218028741641547 0.0 0.0 1.0 -1.7291234508991238</shift>
+      <correlation>0.9715100601384444</correlation>
+      <hash>1865.0</hash>
+      <overlap_boundingbox>912.0 911.0 0.0 1008.0 2830.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="6" view_setup_b="2" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 11.667292148002161 0.0 1.0 0.0 -9.273889415560689 0.0 0.0 1.0 -0.13138526658216473</shift>
+      <correlation>0.9782166886390897</correlation>
+      <hash>-23670.0</hash>
+      <overlap_boundingbox>-911.0 911.0 0.0 -816.0 2830.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="8" view_setup_b="4" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 -31.166442078384193 0.0 1.0 0.0 -6.686944737974045 0.0 0.0 1.0 -1.5320751889944404</shift>
+      <correlation>0.9738636644962015</correlation>
+      <hash>-49193.0</hash>
+      <overlap_boundingbox>912.0 -2736.0 0.0 1008.0 -817.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="4" view_setup_b="0" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 16.252401728123004 0.0 1.0 0.0 -6.577549089414788 0.0 0.0 1.0 -1.1436091830828445</shift>
+      <correlation>0.9667983694643194</correlation>
+      <hash>-74728.0</hash>
+      <overlap_boundingbox>-911.0 -2736.0 0.0 -816.0 -817.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="12" view_setup_b="8" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 -8.999816333520812 0.0 1.0 0.0 -6.912892261547313 0.0 0.0 1.0 -1.1666677471956841</shift>
+      <correlation>0.9836101857029611</correlation>
+      <hash>-23670.0</hash>
+      <overlap_boundingbox>2736.0 -2736.0 0.0 2831.0 -817.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="10" view_setup_b="7" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 82.76117465453694 0.0 1.0 0.0 10.377928366406195 0.0 0.0 1.0 586.1856850957693</shift>
+      <correlation>0.5821931965399733</correlation>
+      <hash>25590.0</hash>
+      <overlap_boundingbox>912.0 2736.0 0.0 1008.0 2830.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="6" view_setup_b="3" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 5.802447965669671 0.0 1.0 0.0 -1.0325673269035178 0.0 0.0 1.0 1.880215038437555</shift>
+      <correlation>0.9830185066979737</correlation>
+      <hash>55.0</hash>
+      <overlap_boundingbox>-911.0 2736.0 0.0 -816.0 2830.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="8" view_setup_b="5" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 -41.62476616542267 0.0 1.0 0.0 2.479806320960847 0.0 0.0 1.0 -0.8470827418364317</shift>
+      <correlation>0.9267653117687448</correlation>
+      <hash>-25468.0</hash>
+      <overlap_boundingbox>912.0 -911.0 0.0 1008.0 -817.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="4" view_setup_b="1" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 4.672475782841502 0.0 1.0 0.0 3.0976266638685956 0.0 0.0 1.0 0.1324287822263789</shift>
+      <correlation>0.9772969680163304</correlation>
+      <hash>-51003.0</hash>
+      <overlap_boundingbox>-911.0 -911.0 0.0 -816.0 -817.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="12" view_setup_b="9" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 -20.407138390932687 0.0 1.0 0.0 2.5027097113431864 0.0 0.0 1.0 -0.3548601193277089</shift>
+      <correlation>0.8407247978136329</correlation>
+      <hash>55.0</hash>
+      <overlap_boundingbox>2736.0 -911.0 0.0 2831.0 -817.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="14" view_setup_b="11" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 -16.481246792726324 0.0 1.0 0.0 -1.7853243133122305 0.0 0.0 1.0 1.5940089056611269</shift>
+      <correlation>0.9645180905409048</correlation>
+      <hash>51113.0</hash>
+      <overlap_boundingbox>2736.0 2736.0 0.0 2831.0 2830.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="10" view_setup_b="9" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 3.1108408288889677 0.0 1.0 0.0 -6.426974764514625 0.0 0.0 1.0 -1.97055944704357</shift>
+      <correlation>0.9743586078875821</correlation>
+      <hash>1878.0</hash>
+      <overlap_boundingbox>912.0 911.0 0.0 2831.0 1008.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="6" view_setup_b="5" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 4.0 0.0 1.0 0.0 -6.0 0.0 0.0 1.0 0.0</shift>
+      <correlation>0.9869472601887991</correlation>
+      <hash>-23644.0</hash>
+      <overlap_boundingbox>-911.0 911.0 0.0 1008.0 1008.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="2" view_setup_b="1" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 5.273934656014262 0.0 1.0 0.0 -5.095624680627566 0.0 0.0 1.0 -1.405833391738914</shift>
+      <correlation>0.9869243804752</correlation>
+      <hash>-49180.0</hash>
+      <overlap_boundingbox>-2735.0 911.0 0.0 -816.0 1008.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="14" view_setup_b="13" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 2.452302262954163 0.0 1.0 0.0 -6.334014552960184 0.0 0.0 1.0 -2.3742288250705315</shift>
+      <correlation>0.9595631630550536</correlation>
+      <hash>27414.0</hash>
+      <overlap_boundingbox>2736.0 911.0 0.0 4655.0 1008.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="15" view_setup_b="10" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 -6.361738066627822 0.0 1.0 0.0 -7.42981353876155 0.0 0.0 1.0 0.02721853503742877</shift>
+      <correlation>0.9111121499600059</correlation>
+      <hash>29213.0</hash>
+      <overlap_boundingbox>2736.0 2736.0 0.0 2831.0 2830.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="7" view_setup_b="2" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 15.148227725978359 0.0 1.0 0.0 -10.075024432940836 0.0 0.0 1.0 -1.8587026342820536</shift>
+      <correlation>0.946127457037957</correlation>
+      <hash>-21845.0</hash>
+      <overlap_boundingbox>-911.0 2736.0 0.0 -816.0 2830.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="9" view_setup_b="4" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 -23.162478372033434 0.0 1.0 0.0 -15.142685411055027 0.0 0.0 1.0 -2.2891038342370393</shift>
+      <correlation>0.9378723374998912</correlation>
+      <hash>-47368.0</hash>
+      <overlap_boundingbox>912.0 -911.0 0.0 1008.0 -817.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="5" view_setup_b="0" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 24.814311954562072 0.0 1.0 0.0 -14.087685853568019 0.0 0.0 1.0 -1.3867584726585014</shift>
+      <correlation>0.9228929714134856</correlation>
+      <hash>-72903.0</hash>
+      <overlap_boundingbox>-911.0 -911.0 0.0 -816.0 -817.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="11" view_setup_b="6" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 -28.594174512074005 0.0 1.0 0.0 -10.974947489581268 0.0 0.0 1.0 -3.946683369078073</shift>
+      <correlation>0.9334677568327894</correlation>
+      <hash>3690.0</hash>
+      <overlap_boundingbox>912.0 2736.0 0.0 1008.0 2830.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="13" view_setup_b="8" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 -3.0509602404655425 0.0 1.0 0.0 -14.788457402388758 0.0 0.0 1.0 -0.7861587678194155</shift>
+      <correlation>0.8263239405277555</correlation>
+      <hash>-21845.0</hash>
+      <overlap_boundingbox>2736.0 -911.0 0.0 2831.0 -817.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="15" view_setup_b="11" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 -11.688046032291936 0.0 1.0 0.0 -6.021315155060165 0.0 0.0 1.0 -0.32991076165888344</shift>
+      <correlation>0.9840627813580082</correlation>
+      <hash>52938.0</hash>
+      <overlap_boundingbox>2736.0 2736.0 0.0 2831.0 4655.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="7" view_setup_b="3" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 9.861735651640629 0.0 1.0 0.0 -1.7474388310447466 0.0 0.0 1.0 -0.4060940736382452</shift>
+      <correlation>0.9532356073725307</correlation>
+      <hash>1880.0</hash>
+      <overlap_boundingbox>-911.0 2736.0 0.0 -816.0 4655.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="9" view_setup_b="5" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 -30.40086178989111 0.0 1.0 0.0 -6.765665141871068 0.0 0.0 1.0 -1.2597990157069034</shift>
+      <correlation>0.9852948181444527</correlation>
+      <hash>-23643.0</hash>
+      <overlap_boundingbox>912.0 -911.0 0.0 1008.0 1008.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="5" view_setup_b="1" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 12.796667983524458 0.0 1.0 0.0 -7.6364433321421075 0.0 0.0 1.0 -0.032308040676972016</shift>
+      <correlation>0.9734621935694504</correlation>
+      <hash>-49178.0</hash>
+      <overlap_boundingbox>-911.0 -911.0 0.0 -816.0 1008.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="11" view_setup_b="7" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 -31.852487145357713 0.0 1.0 0.0 -6.535800684984224 0.0 0.0 1.0 -1.127290747450843</shift>
+      <correlation>0.9702095410892183</correlation>
+      <hash>27415.0</hash>
+      <overlap_boundingbox>912.0 2736.0 0.0 1008.0 4655.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="13" view_setup_b="9" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 -9.566763161450922 0.0 1.0 0.0 -6.316831084214982 0.0 0.0 1.0 -0.2910058454591549</shift>
+      <correlation>0.9853815507371081</correlation>
+      <hash>1880.0</hash>
+      <overlap_boundingbox>2736.0 -911.0 0.0 2831.0 1008.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="5" view_setup_b="2" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 9.470098770536424 0.0 1.0 0.0 0.7390098405899153 0.0 0.0 1.0 0.26275819829357655</shift>
+      <correlation>0.9880559009552449</correlation>
+      <hash>-25492.0</hash>
+      <overlap_boundingbox>-911.0 911.0 0.0 -816.0 1008.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="13" view_setup_b="10" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 -15.206146276217737 0.0 1.0 0.0 2.080538976893081 0.0 0.0 1.0 1.8884043783701498</shift>
+      <correlation>0.9797112077574377</correlation>
+      <hash>25566.0</hash>
+      <overlap_boundingbox>2736.0 911.0 0.0 2831.0 1008.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+    <PairwiseResult view_setup_a="9" view_setup_b="6" tp_a="0" tp_b="0">
+      <shift>1.0 0.0 0.0 -36.741818857818885 0.0 1.0 0.0 1.2002976440098791 0.0 0.0 1.0 0.21891838967714086</shift>
+      <correlation>0.8603870735822987</correlation>
+      <hash>43.0</hash>
+      <overlap_boundingbox>912.0 911.0 0.0 1008.0 1008.0 1413.0</overlap_boundingbox>
+    </PairwiseResult>
+  </StitchingResults>
+  <IntensityAdjustments />
+</SpimData>
