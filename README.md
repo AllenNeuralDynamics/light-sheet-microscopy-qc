@@ -1,55 +1,66 @@
 # Light Sheet Microscopy QC
 
-Python QC utilities for validating **tile alignment outputs** from light sheet microscopy pipelines.
+Simple QC tools for checking tile alignment outputs from light sheet microscopy pipelines.
 
-This repo runs a QC pass over an XML, extracts pairwise alignment links, writes a CSV of link metrics, and generates diagnostic plots (correlation ranking, shift distributions, and a grid view of low-correlation links). Outputs are written to S3 and can be mirrored locally for inspection.
+This package reads an aligned XML, extracts pairwise tile alignment metrics, and writes easy-to-review QC outputs such as CSVs, shift plots, correlation plots, and max-projection mosaics.
 
-## What it produces
+## Current focus
 
-Given an XML containing `<StitchingResults>` and nominal grid transforms:
+This repo is organized around two registration workflows:
 
-### Outputs (written under an S3 prefix)
-- `pairwise_links.csv`  
-  Columns: `TileA, TileB, ShiftX, ShiftY, ShiftZ, Correlation, OverlapX, OverlapY, OverlapZ, Alignment`
+* `phase_correlation/`
+  Current working QC tools for correlation-based tile alignment.
 
-- `corr_rank.png`  
-  Correlation vs rank (pairwise links sorted by correlation descending)
+* `feature_based/`
+  Placeholder for feature-based registration QC tools coming soon.
 
-- `shifts_all.png`  
-  ShiftX / ShiftY / ShiftZ distributions grouped by link orientation category  
-  (`top_bottom`, `left_right`, `corner`), derived from overlap extents.
+## What the QC does
 
-- `bad_links_grid.png`  
-  Tile nodes plotted on nominal grid indices with edges drawn for “bad” links
-  (correlation below threshold), color-banded by severity:
-  - green: 0.80 ≤ corr < 0.90
-  - yellow: 0.70 ≤ corr < 0.80
-  - red: corr < 0.70
+For a correlation-based alignment XML, the QC can:
 
-## How it Works (high level)
+* read local or `s3://` XML files
+* extract pairwise tile links from `StitchingResults`
+* measure X/Y/Z shifts, correlation, overlap size, and link orientation
+* optionally mark links removed by the solver
+* generate plots for correlation ranking and shift distributions
+* generate a depth-colored max projection mosaic
+* overlay pairwise links on the mosaic
 
-1. Load XML (local path or `s3://...`)
-2. Build a nominal tile grid from `ViewRegistrations` using the
-   `Translation to Nominal Grid` transform.
-3. Parse pairwise links from `StitchingResults/PairwiseResult`:
-   - shifts from the `shift` affine (must be pure translation)
-   - correlation score
-   - overlap bounding box extents
-4. Classify each link orientation from overlap X vs Y ratio:
-   - `top_bottom`, `left_right`, or `corner`
-5. Write CSV + plots to S3.
+The paths can be local paths or S3 paths.
 
-## Running in Code Ocean (current pipeline.py behavior)
+## Running
 
-`pipeline.py` is designed for Code Ocean-style mounts:
+The main entry point is `pipeline.py`.
 
-- Reads dataset name from:
-  `/data/output_aind_metadata/data_description.json` (expects `{"name": ...}`)
-- Finds `/data/bigstitcher*.xml*` and prefers the plain `.xml`
-- Writes QC to:
-  `s3://aind-open-data/<dataset_name>/image_tile_alignment/alignment_metrics`
-- Mirrors that S3 prefix into `/results` and prints the `/results` tree
-
-### Example
 ```bash
 python pipeline.py
+```
+
+`pipeline.py` runs the current phase-correlation QC workflow and writes the generated metrics and plots to the configured output location.
+
+## Repository layout
+
+```text
+.
+├── examples/
+│   ├── bigstitcher.xml
+│   ├── solver_removed_links.csv
+│   └── metrics-test/
+├── pipeline.py
+├── pyproject.toml
+├── README.md
+├── src/
+│   └── microscopy_qc/
+│       ├── phase_correlation/
+│       └── feature_based/
+└── tests/
+```
+
+## Status
+
+This project is actively developing.
+
+<br>
+
+
+The correlation-based QC workflow is the current working path. Feature-based registration QC is planned next.
