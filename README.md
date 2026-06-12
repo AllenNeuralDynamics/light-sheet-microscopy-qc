@@ -4,6 +4,8 @@ Simple QC tools for checking tile alignment outputs from light sheet microscopy 
 
 This package reads an aligned XML, extracts pairwise tile alignment metrics, and writes easy-to-review QC outputs such as CSVs, shift plots, correlation plots, and max-projection mosaics.
 
+<img width="1044" height="2866" alt="max_projection_with_links" src="https://github.com/user-attachments/assets/9b6a4408-de95-4363-90ac-97fc2b66fbd9" />
+
 ## Current focus
 
 This repo is organized around two registration workflows:
