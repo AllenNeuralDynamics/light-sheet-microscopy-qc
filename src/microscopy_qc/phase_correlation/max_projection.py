@@ -275,12 +275,8 @@ class NominalMaxProjectionMosaic:
         return rows
 
     def open_ome_zarr_level(self, zarr_path: str):
-        if self.is_s3_path(zarr_path):
-            s3_fs = s3fs.S3FileSystem(anon=False)
-            store = s3fs.S3Map(root=zarr_path.rstrip("/"), s3=s3_fs, check=False)
-            return da.from_zarr(store, component=self.zarr_scale_level)
-
-        return da.from_zarr(zarr_path, component=self.zarr_scale_level)
+        level_path = f"{zarr_path.rstrip('/')}/{self.zarr_scale_level}"
+        return da.from_zarr(level_path, mode="r")
 
     def max_projection_and_depth_index(self, vol_zyx: da.Array | np.ndarray) -> tuple[np.ndarray, np.ndarray]:
         max_yx = vol_zyx.max(axis=0).compute().astype(np.float32)
